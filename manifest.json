@@ -1,0 +1,19 @@
+{
+  "name": "Samosa Superstar 3D",
+  "short_name": "Samosa 3D",
+  "description": "3D Food Catching Adventure",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#172b2b",
+  "theme_color": "#172b2b",
+  "icons": [
+    {
+      "src": "./app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
