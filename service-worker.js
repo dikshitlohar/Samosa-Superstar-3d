@@ -1,5 +1,5 @@
 
-const CACHE_NAME = 'samosa-superstar-v1';
+const CACHE_NAME = 'samosa-superstar-v2';
 
 const FILES = [
   './',
